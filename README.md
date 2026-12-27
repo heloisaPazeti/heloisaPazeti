@@ -1,5 +1,5 @@
 <p align="center">
-<img align="center" height="100%" width="50%" src="https://github.com/heloisaPazeti/heloisaPazeti/blob/main/Welcome4.gif"/>
+<img align="center" height="100%" width="50%" src="docs/Wallpaper.gif">
 </p>
 
 ##
@@ -26,4 +26,11 @@
 
 #### C++
 
-<img src="docs/.png" alt="Gameplay" width="448">
+<p>
+<a href="https://github.com/heloisaPazeti/snake-game-cpp/"><img src="docs/snake_game_cover.png" alt="Snake Game Cover" width="448"></a>A recreation of the original Snake Game in C++, developed without a game engine.Simple,yet addictive. C'mon, [look at it!](https://github.com/heloisaPazeti/snake-game-cpp/) 
+</p>
+
+<p>
+<a href="https://github.com/heloisaPazeti/space-invaders-cpp/"><img src="docs/space_invaders_cover.png" alt="Space Invaders Cover" width="448"></a>
+A recreation of the original Snake Game in C++, developed without a game engine.Simple,yet addictive.
+</p>
