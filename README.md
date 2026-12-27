@@ -1,5 +1,5 @@
 <p align="center">
-<img align="center" height="100%" width="50%" src="docs/Wallpaper.gif">
+<img align="center" height="100%" width="50%" src="docs/Welcome.gif">
 </p>
 
 ##
@@ -9,7 +9,7 @@
 <p align="center">
   I'm a Computer Engineering student at the <b>University of São Paulo (USP)</b>,<br>
   currently on an exchange program at <b>École nationale supérieure d'arts et métiers (ENSAM)</b>.<br>
-  Take a look at some of my best work in my portfolio below!
+  Take a look at some of my best work below!
 </p>
 
 <p align="center">
@@ -24,13 +24,15 @@
 ##
 <h3 align="center">Projects</h3>
 
+#### C#
+
+- <b>Space War:</b> A small 2D space racing / endless-runner game developed in Unity/C#. Boy, don't I love space, [fly through it!](https://github.com/heloisaPazeti/SpaceWar)
+
 #### C++
 
-<p>
-<a href="https://github.com/heloisaPazeti/snake-game-cpp/"><img src="docs/snake_game_cover.png" alt="Snake Game Cover" width="448"></a>A recreation of the original Snake Game in C++, developed without a game engine.Simple,yet addictive. C'mon, [look at it!](https://github.com/heloisaPazeti/snake-game-cpp/) 
-</p>
+- <b>The Snake Game:</b> A recreation of the original Snake Game in C++, developed without a game engine. Simple, yet addictive. C'mon, [look at it!](https://github.com/heloisaPazeti/snake-game-cpp/)
+- <b>Space Invaders</b>A from-scratch clone of the classic arcade game, written in modern C++ without a game engine. [Check out](https://github.com/heloisaPazeti/space-invaders-cpp/) the reason engines are important!
 
-<p>
-<a href="https://github.com/heloisaPazeti/space-invaders-cpp/"><img src="docs/space_invaders_cover.png" alt="Space Invaders Cover" width="448"></a>
-A recreation of the original Snake Game in C++, developed without a game engine.Simple,yet addictive.
-</p>
+#### C
+
+- <b>Data Structure:</b> A collection of data structures and related programming exercises implemented in C as part of my studies in Data Structures. [Analyze it yourself](https://github.com/heloisaPazeti/EstruturaDeDados).
