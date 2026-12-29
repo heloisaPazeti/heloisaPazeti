@@ -31,7 +31,7 @@
 #### C++
 
 - <b>The Snake Game:</b> A recreation of the original Snake Game in C++, developed without a game engine. Simple, yet addictive. C'mon, [look at it!](https://github.com/heloisaPazeti/snake-game-cpp/)
-- <b>Space Invaders:</b> A from-scratch clone of the classic arcade game, written in modern C++ without a game engine. [Check out](https://github.com/heloisaPazeti/space-invaders-cpp/) the reason engines are important!
+- <b>Space Invaders:</b> A from-scratch clone of the classic arcade game, written in modern C++ without a game engine. [Check out](https://github.com/heloisaPazeti/space-invaders-cpp/) why engines are important!
 
 #### C
 
