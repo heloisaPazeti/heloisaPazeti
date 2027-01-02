@@ -26,6 +26,7 @@
 
 #### C#
 
+- <b>A Ghost Story:</b> A 2D game in production (the plot is still a secret). [Check out](https://github.com/heloisaPazeti/A_Ghost_Story/) the mechanics that are already there!
 - <b>Space War:</b> A small 2D space racing / endless-runner game developed in Unity/C#. Boy, don't I love space, [fly through it!](https://github.com/heloisaPazeti/SpaceWar)
 
 #### C++
